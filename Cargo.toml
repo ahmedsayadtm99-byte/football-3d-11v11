@@ -1,0 +1,25 @@
+[package]
+name = "football3d"
+version = "0.1.0"
+edition = "2021"
+description = "Lightweight 11v11 3D football game in Rust using macroquad"
+
+[dependencies]
+macroquad = "0.4"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[package.metadata.android]
+package = "com.antigravity.football3d"
+label = "Football 3D 11v11"
+min_sdk_version = 24
+target_sdk_version = 37
+compile_sdk_version = 37
+fullscreen = false
+opengles_version = [3, 0]
+icon = ""
