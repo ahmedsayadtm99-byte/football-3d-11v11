@@ -29,6 +29,12 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Accept Android SDK Licenses
+        run: |
+          mkdir -p ${ANDROID_HOME}/licenses
+          echo "8933bad16c54b86d888d30e1c322af275069a66d" > ${ANDROID_HOME}/licenses/android-sdk-license
+          echo "d56f5187473751e9e9a18459338655af5ab6f88b" > ${ANDROID_HOME}/licenses/android-sdk-preview-license
+
       - name: Setup Android SDK & NDK
         run: |
           mkdir -p $HOME/.android
