@@ -15,11 +15,12 @@ panic = "abort"
 strip = true
 
 [package.metadata.android]
-package = "com.antigravity.football3d"
+package_name = "com.antigravity.football3d"
 label = "Football 3D 11v11"
 min_sdk_version = 24
 target_sdk_version = 37
-compile_sdk_version = 37
+android_version = 37
 fullscreen = false
-opengles_version = [3, 0]
-icon = ""
+opengles_version_major = 3
+opengles_version_minor = 0
+build_targets = ["aarch64-linux-android"]
